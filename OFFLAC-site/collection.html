@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OFFLAC — Collection</title>
+  <meta name="description" content="Explore OFFLAC products featuring sustainable streetwear." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OFFLAC home">
+        <img src="images/logo.png" alt="OFFLAC logo"> OFFLAC
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="siteNav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="collection.html">Collection</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button id="themeToggle" class="theme-toggle" aria-pressed="false">🌓</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Collection</h1>
+
+    <!-- Live search -->
+    <div class="search-bar">
+      <label for="productSearch" class="visually-hidden">Search products</label>
+      <input id="productSearch" type="search" placeholder="Search products… (e.g., shirt, clown)">
+    </div>
+
+    <!-- Product grid (populated by script.js via fetch) -->
+    <div id="products" class="grid grid-3 products" aria-live="polite">
+      <div class="skeleton" aria-hidden="true"></div>
+      <div class="skeleton" aria-hidden="true"></div>
+      <div class="skeleton" aria-hidden="true"></div>
+    </div>
+
+    <!-- Inline fallback data so it works from file:// too -->
+    <script id="productData" type="application/json">
+    [
+      {
+        "title": "CLOWN WORLD",
+        "image": "images/clown-world.png",
+        "alt": "Back view of a white t-shirt with a colorful clown graphic",
+        "price": "$29.99",
+        "description": "Step up your streetwear game with this bold and edgy graphic tee. The playful yet rebellious design captures the essence of contemporary urban culture."
+      },
+      {
+        "title": "STREET WEAR",
+        "image": "images/street-wear.png",
+        "alt": "Three OFFLAC tees on hangers in green, blue, and cream",
+        "price": "$59.99",
+        "description": "Elevate your casual wardrobe with bold OFFLAC t-shirts. Available in Forest Green, Royal Blue, and Cream for a pop of color and confident style."
+      },
+      {
+        "title": "BOWLING SHIRT",
+        "image": "images/bowling-shirt.png",
+        "alt": "Model wearing a short-sleeve bowling shirt in a studio",
+        "price": "$49.99",
+        "description": "Minimal short-sleeve button-up with chest embroidery. Versatile enough to dress up or down for effortless sophistication."
+      }
+    ]
+    </script>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <p>&copy; <span id="year"></span> OFFLAC. All rights reserved.</p>
+      <ul class="footer-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Modal root for Quick View -->
+  <div id="modalRoot" aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

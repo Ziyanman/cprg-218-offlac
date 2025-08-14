@@ -1,0 +1,23 @@
+[
+  {
+    "title": "CLOWN WORLD",
+    "image": "images/clown-world.png",
+    "alt": "Back view of a white t-shirt with a colorful clown graphic",
+    "price": "$29.99",
+    "description": "Step up your streetwear game with this bold and edgy graphic tee. The playful yet rebellious design captures the essence of contemporary urban culture."
+  },
+  {
+    "title": "STREET WEAR",
+    "image": "images/street-wear.png",
+    "alt": "Three OFFLAC tees on hangers in green, blue, and cream",
+    "price": "$59.99",
+    "description": "Elevate your casual wardrobe with bold OFFLAC t-shirts. Available in Forest Green, Royal Blue, and Cream for a pop of color and confident style."
+  },
+  {
+    "title": "BOWLING SHIRT",
+    "image": "images/bowling-shirt.png",
+    "alt": "Model wearing a short-sleeve bowling shirt in a studio",
+    "price": "$49.99",
+    "description": "Minimal short-sleeve button-up with chest embroidery. Versatile enough to dress up or down for effortless sophistication."
+  }
+]
